@@ -97,7 +97,7 @@ const PRECIOS = {
   2400
  ]
 }; // clave -> [nombre, céntimos]
-const MINIMO_ENVIO = 0; // céntimos
+const MINIMO_ENVIO = 3500; // céntimos
 const ORIGENES = ['https://marcserrano95-max.github.io']; // añadir aquí su dominio cuando lo tenga
 
 const cors = (origen) => ({
