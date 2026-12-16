@@ -8,6 +8,10 @@ const PRECIOS = {
   "Desayuno regalo (2-4 personas)",
   3500
  ],
+ "turron-p": [
+  "Tarta de queso de turrón · pequeña (2-3 porciones)",
+  900
+ ],
  "tarta-vina-g": [
   "Tarta de queso La Viña · grande (12-14 raciones)",
   3800
