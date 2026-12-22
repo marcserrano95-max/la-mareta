@@ -150,10 +150,10 @@ export default {
     f.append('cancel_url', vuelta + '?pago=no');
     f.append('phone_number_collection[enabled]', 'true');
     f.append('custom_text[submit][message]', envio
-      ? 'Pagas los dulces. El envío por Uber te lo confirmamos por WhatsApp.'
+      ? 'Pagas los dulces. El envío te lo confirmamos por WhatsApp.'
       : 'Recogida en La Mareta, C/ Albal 1, Paiporta, el día elegido.');
     const meta = {
-      modalidad: envio ? 'Envío a domicilio (Uber)' : 'Recoger en tienda',
+      modalidad: envio ? 'Envío a domicilio' : 'Recoger en tienda',
       nombre: corta(p.nombre, 100), dia: corta(p.fecha, 20),
       direccion: envio ? corta(p.direccion) : '', notas: corta(p.notas),
     };
